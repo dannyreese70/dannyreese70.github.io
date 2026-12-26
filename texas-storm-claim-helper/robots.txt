@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dannyreese70.github.io/texas-storm-claim-helper/sitemap.xml

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deductible vs Claim Break-Even Calculator for Texas Hail</title>
+<meta name="description" content="Free deductible vs claim break-even calculator for Texas homeowners and drivers: compare repair cost, dollar or percent deductible, and premium surcharges." />
+<meta name="google-site-verification" content="AiMrUjXNmpPbO10pGP9u_NYp68Gp-RUwkx1X84zP0CM" />
+<link rel="canonical" href="https://dannyreese70.github.io/texas-storm-claim-helper/deductible-break-even-calculator" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Deductible vs Claim Break-Even Calculator for Texas Hail" />
+<meta property="og:description" content="Free deductible vs claim break-even calculator for Texas homeowners and drivers: compare repair cost, dollar or percent deductible, and premium surcharges." />
+<meta property="og:url" content="https://dannyreese70.github.io/texas-storm-claim-helper/deductible-break-even-calculator" />
+<meta property="og:site_name" content="Texas Storm Claim Helper" />
+<meta name="twitter:card" content="summary" />
+<meta name="theme-color" content="#0b1220" />
+<link rel="icon" href="/texas-storm-claim-helper/favicon.svg" type="image/svg+xml" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Deductible vs. Claim Break-Even Calculator","url":"https://dannyreese70.github.io/texas-storm-claim-helper/deductible-break-even-calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free deductible vs claim break-even calculator for Texas homeowners and drivers: compare repair cost, dollar or percent deductible, and premium surcharges."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I know if filing a hail claim is worth it?","acceptedAnswer":{"@type":"Answer","text":"Compare the estimated repair cost with your deductible plus any premium surcharge you expect over the next few years. If the insurer's payment minus surcharges is more than zero, filing may make financial sense. The break-even calculator does this math."}},{"@type":"Question","name":"How is a Texas percentage wind and hail deductible calculated?","acceptedAnswer":{"@type":"Answer","text":"A percentage deductible is usually a percentage of your dwelling coverage limit. On a $300,000 dwelling limit, 1% is $3,000 and 2% is $6,000."}},{"@type":"Question","name":"Is this site a public adjuster or insurance agency?","acceptedAnswer":{"@type":"Answer","text":"No. This is an independent informational guide with free tools. It is not a public adjuster, law firm, or insurance agency."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dannyreese70.github.io/texas-storm-claim-helper/"},{"@type":"ListItem","position":2,"name":"Deductible vs. Claim Break-Even Calculator","item":"https://dannyreese70.github.io/texas-storm-claim-helper/deductible-break-even-calculator"}]}</script>
+<style>:root{--bg:#f3f4f6;--surface:#fff;--ink:#111827;--muted:#3f4a5a;--border:#cfd6df;--navy:#0b1220;--amber:#ffb703;--amber-d:#d99400;--blue:#0b4fa8;--green:#0b6b45;--red:#b42318;--radius:12px;--shadow:0 4px 16px rgba(11,18,32,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header.site{background:var(--navy);color:#fff;border-bottom:4px solid var(--amber)}
+.hi{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0}
+.brand{color:#fff;font-weight:800;font-size:1.15rem;text-decoration:none}
+.brand b{color:var(--amber)}
+nav.main{display:flex;gap:14px;flex-wrap:wrap}nav.main a{color:#fff;font-weight:700;font-size:.95rem;text-decoration:none;padding:4px 0}nav.main a:hover{color:var(--amber)}
+.hero{background:linear-gradient(135deg,#0b1220,#16243d 70%,#22365a);color:#fff;padding:34px 0 30px}
+.eyebrow{display:inline-block;background:var(--amber);color:#111;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+h1{margin:0 0 10px;font-size:clamp(1.65rem,3.6vw,2.45rem);line-height:1.15}
+.hero p{color:#eef2f7;max-width:820px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:800;padding:12px 16px;border-radius:10px;border:2px solid transparent;cursor:pointer;text-decoration:none;font-size:1rem;min-height:46px}
+.btn-amber{background:var(--amber);color:#111}.btn-amber:hover{background:#ffc633}
+.btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-out{background:#fff;color:var(--ink);border-color:#8a95a5}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+section.block{padding:30px 0}section.block+section.block{border-top:1px solid var(--border)}
+h2{font-size:clamp(1.3rem,2.3vw,1.7rem);margin:0 0 8px}
+.muted{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.tool{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}
+@media(max-width:820px){.tool{grid-template-columns:1fr}}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:420px){.results{grid-template-columns:1fr}}
+.stat{background:#eef2f7;border:1px solid var(--border);border-radius:10px;padding:10px}.stat span{display:block;font-size:.82rem;color:var(--muted);font-weight:600}.stat b{font-size:1.35rem}
+.stat.big{background:#0b1220;color:#fff;border-color:#0b1220}.stat.big span{color:#ffd166}.stat.big b{color:#fff}
+.note{margin-top:12px;padding:12px;border-left:5px solid var(--amber);background:#fff8e1;border-radius:8px}
+.gear li{margin:6px 0}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+label.f{display:block;font-weight:700;font-size:.95rem}label.f select,label.f input{display:block;width:100%;margin-top:4px;padding:11px 10px;border:2px solid #8a95a5;border-radius:8px;font-size:1.05rem;background:#fff;color:#111}
+.chk-group{margin-top:10px}.chk-group h3{margin:16px 0 6px;border-bottom:2px solid var(--navy);padding-bottom:4px}
+.chk-item{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--border);font-size:1rem}
+.chk-item input{margin-top:4px;width:24px;height:24px;flex:none}.chk-item.done span.t{text-decoration:line-through;color:var(--muted)}
+.progress{font-weight:800;margin:8px 0}
+.partner{background:#0b1220;color:#fff;border-radius:var(--radius);padding:22px;border-top:5px solid var(--amber)}
+.partner h2{color:#fff}.partner p{color:#eef2f7}
+.partner .card{color:var(--ink)}.partner .card p{color:var(--muted)}
+.merch{background:#fff;border:3px solid var(--amber);border-radius:var(--radius);padding:16px 18px;margin-top:14px}
+.strip{background:var(--amber);color:#111;padding:12px 0;font-weight:700}.strip a{color:#111;font-weight:800}
+.crumbs{font-size:.88rem;color:var(--muted);padding:12px 0 0}.crumbs a{color:var(--muted)}
+details{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.site{background:var(--navy);color:#e5eaf1;padding:28px 0;margin-top:30px;font-size:.92rem}footer.site a{color:#ffd166}
+.disc{background:#fff8e1;border:1px solid #e6c35c;border-radius:10px;padding:10px 14px;font-size:.9rem;margin:16px 0}
+.safety{border-left:5px solid var(--red);background:#fdf0ef;padding:10px 14px;border-radius:8px}
+.guide-list li{margin:6px 0}
+.print-only{display:none}
+table.data{width:100%;border-collapse:collapse}table.data td,table.data th{border-bottom:1px solid var(--border);padding:6px;text-align:left}
+@media print{
+ header.site,nav.main,.no-print,.hero .actions,footer.site,.partner,.strip,.crumbs,details,.merch{display:none!important}
+ body{background:#fff;font-size:12pt;color:#000}.print-only{display:block}.card{box-shadow:none;border:none;padding:0}
+ .hero{background:#fff;color:#000;padding:0}.hero p{color:#000}.eyebrow{display:none}
+ .chk-item input{-webkit-appearance:none;appearance:none;border:2px solid #000;border-radius:3px}
+ .stat{border:1px solid #000;background:#fff}.stat.big{background:#fff;color:#000}.stat.big b,.stat.big span{color:#000}
+ a{color:#000;text-decoration:none}
+}</style>
+</head>
+<body>
+<header class="site"><div class="wrap hi"><a class="brand" href="/texas-storm-claim-helper/">&#9928; Texas <b>Storm Claim Helper</b></a><nav class="main" aria-label="Main"><a href="/texas-storm-claim-helper/deductible-break-even-calculator">Break-Even Calculator</a><a href="/texas-storm-claim-helper/storm-damage-checklist">Storm Checklist</a><a href="/texas-storm-claim-helper/#guides">Guides</a><a href="https://dannyreese70-merch.printify.me" rel="noopener" target="_blank">Merch Store</a></nav></div></header>
+<div class="wrap crumbs"><a href="/texas-storm-claim-helper/">Home</a> &rsaquo; Deductible vs. Claim Break-Even Calculator</div><section class="hero"><div class="wrap"><span class="eyebrow">Free Tool</span><h1>Deductible vs. Claim Break-Even Calculator</h1><p>Free deductible vs claim break-even calculator for Texas homeowners and drivers: compare repair cost, dollar or percent deductible, and premium surcharges.</p></div></section><section class="block"><div class="wrap"><div id="calc" class="tool"><div class="card"><form id="be-form" onsubmit="return false"><div class="form-grid"><label class="f">Claim type<select id="b-kind"><option value="home" selected>Home / roof (wind &amp; hail)</option><option value="auto">Auto / truck (comprehensive hail)</option></select></label><label class="f">Estimated repair cost ($)<input id="b-repair" type="number" inputmode="decimal" min="0" step="50" value="9000" /></label><label class="f">Deductible type<select id="b-dtype"><option value="percent" selected>Percentage of dwelling coverage</option><option value="dollar">Flat dollar amount</option></select></label><label class="f" id="b-pct-wrap">Wind/hail deductible (%)<input id="b-pct" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="2" /></label><label class="f" id="b-home-wrap">Dwelling coverage / insured value ($)<input id="b-home" type="number" inputmode="decimal" min="0" step="1000" value="300000" /></label><label class="f" id="b-dol-wrap">Deductible ($)<input id="b-dol" type="number" inputmode="decimal" min="0" step="50" value="1000" /></label><label class="f">Estimated annual premium surcharge if you file ($)<input id="b-sur" type="number" inputmode="decimal" min="0" step="10" value="150" /></label><label class="f">Years the surcharge lasts<select id="b-years"><option value="3">3 years</option><option value="4" selected>4 years</option><option value="5">5 years</option><option value="1">1 year</option><option value="2">2 years</option></select></label><label class="f">Depreciation withheld, if ACV or held back ($)<input id="b-dep" type="number" inputmode="decimal" min="0" step="50" value="0" /></label></div><div class="actions"><button class="btn btn-out" type="button" id="b-reset">Reset example</button><button class="btn btn-amber no-print" type="button" onclick="window.print()">Print results</button></div><p class="muted" style="font-size:.88rem">Percentage deductibles are common on Texas wind/hail coverage and are usually 1% or 2% of the dwelling limit. Leave the surcharge at 0 if you do not expect one. Depreciation is optional.</p></form></div><div class="card" aria-live="polite"><h3 style="margin-top:0">Your break-even results</h3><div class="results"><div class="stat"><span>Deductible in dollars</span><b id="b-r-ded">$0.00</b></div><div class="stat"><span>Estimated insurer payment</span><b id="b-r-pay">$0.00</b></div><div class="stat"><span>Total surcharge over years</span><b id="b-r-sur">$0.00</b></div><div class="stat big"><span>Net benefit of filing</span><b id="b-r-net">$0.00</b></div><div class="stat"><span>Break-even repair cost</span><b id="b-r-be">$0.00</b></div><div class="stat"><span>Your cost if you pay yourself</span><b id="b-r-oop">$0.00</b></div><div class="stat"><span>Your cost if you file</span><b id="b-r-file">$0.00</b></div><div class="stat"><span>Result</span><b id="b-r-verdict" style="font-size:1.05rem">&mdash;</b></div></div><p class="note" id="b-r-note"></p><p class="muted" style="font-size:.84rem">Estimate only. Insurer payments depend on coverage, depreciation, exclusions, and the adjuster's estimate. Ask your insurer how a claim may affect your premium.</p></div></div><p class="safety"><strong>Independent Informational Guide — Not a Public Adjuster, Law Firm, or Insurance Agency.</strong> This site does not adjust, negotiate, or file claims and does not sell insurance. Always follow your policy and advice from licensed professionals.</p></div></section><section class="block no-print" id="storm-gear"><div class="wrap"><div class="partner"><h2>Storm Protection &amp; Damage Documentation Gear</h2><p>Roof tarps, hail car covers, moisture meters, inspection lights, and drying gear that help protect property and document damage. Every link below goes to live Amazon results.</p><div class="grid"><div class="card"><h3 style="margin-top:0">Heavy-duty roof tarps</h3><p>Temporary covers for damaged roofs, sheds, and vehicles.</p><a class="btn btn-amber" href="https://www.amazon.com/s?k=heavy%20duty%20roof%20tarp&amp;tag=texastruckerg-20" rel="sponsored nofollow noopener" target="_blank">See roof tarps on Amazon</a></div><div class="card"><h3 style="margin-top:0">Hail-proof car covers</h3><p>Padded covers that cushion hail impacts on cars and trucks.</p><a class="btn btn-amber" href="https://www.amazon.com/s?k=hail%20proof%20car%20cover%20padded&amp;tag=texastruckerg-20" rel="sponsored nofollow noopener" target="_blank">See hail car covers on Amazon</a></div><div class="card"><h3 style="margin-top:0">Moisture meters &amp; inspection lights</h3><p>Find hidden water and document damage in attics and ceilings.</p><a class="btn btn-amber" href="https://www.amazon.com/s?k=pinless%20moisture%20meter&amp;tag=texastruckerg-20" rel="sponsored nofollow noopener" target="_blank">See inspection gear on Amazon</a></div><div class="card"><h3 style="margin-top:0">Shop vacs &amp; dehumidifiers</h3><p>Remove standing water and dry out rooms after leaks.</p><a class="btn btn-amber" href="https://www.amazon.com/s?k=dehumidifier%20for%20water%20damage&amp;tag=texastruckerg-20" rel="sponsored nofollow noopener" target="_blank">See drying gear on Amazon</a></div></div><p style="font-size:.88rem">As an Amazon Associate we earn from qualifying purchases.</p><div class="merch"><h3 style="margin-top:0">Merch Store for Texas Drivers</h3><p>Texas-proud shirts, hoodies, hats, and mugs for drivers and truck owners from the <a href="https://dannyreese70-merch.printify.me" rel="noopener" target="_blank">Danny Reese merch store</a>.</p></div></div></div></section><section class="block"><div class="wrap"><h2>Frequently Asked Questions</h2><details><summary>How do I know if filing a hail claim is worth it?</summary><p>Compare the estimated repair cost with your deductible plus any premium surcharge you expect over the next few years. If the insurer&#39;s payment minus surcharges is more than zero, filing may make financial sense. The break-even calculator does this math.</p></details><details><summary>How is a Texas percentage wind and hail deductible calculated?</summary><p>A percentage deductible is usually a percentage of your dwelling coverage limit. On a $300,000 dwelling limit, 1% is $3,000 and 2% is $6,000.</p></details><details><summary>Is this site a public adjuster or insurance agency?</summary><p>No. This is an independent informational guide with free tools. It is not a public adjuster, law firm, or insurance agency.</p></details></div></section><section class="block no-print"><div class="wrap"><div class="grid"><div class="card"><h3 style="margin-top:0">Deductible vs. Claim Break-Even Calculator</h3><p>Compare repair cost, dollar or percentage deductible, and premium surcharges to see whether filing makes financial sense.</p><a class="btn btn-amber" href="/texas-storm-claim-helper/deductible-break-even-calculator">Open calculator</a></div><div class="card"><h3 style="margin-top:0">Storm Damage Documentation Checklist</h3><p>Check off roof, siding, window, auto, water, receipt, and adjuster prep items. Saves on your device and prints in one click.</p><a class="btn btn-amber" href="/texas-storm-claim-helper/storm-damage-checklist">Open checklist</a></div></div></div></section><div class="wrap"><p class="disc"><strong>Affiliate disclosure:</strong> As an Amazon Associate we earn from qualifying purchases. Gear links go to Amazon search results with our associate tag. <strong>Independent Informational Guide — Not a Public Adjuster, Law Firm, or Insurance Agency.</strong></p></div><script>
+(function(){
+function $(id){return document.getElementById(id);}
+function num(id){var e=$(id);var v=e?parseFloat(e.value):0;return isFinite(v)&&v>0?v:0;}
+function money(n){var s=n<0?'-':'';return s+'$'+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calc(){if(!$('calc'))return;
+ var kind=$('b-kind').value,repair=num('b-repair'),dtype=$('b-dtype').value;
+ if(kind==='auto'&&dtype==='percent'){dtype='dollar';}
+ var ded=dtype==='percent'?num('b-home')*Math.min(num('b-pct'),100)/100:num('b-dol');
+ $('b-pct-wrap').style.display=dtype==='percent'?'':'none';$('b-home-wrap').style.display=dtype==='percent'?'':'none';$('b-dol-wrap').style.display=dtype==='percent'?'none':'';
+ var sur=num('b-sur'),years=parseInt($('b-years').value,10)||0,dep=num('b-dep');
+ var pay=Math.max(0,repair-ded-dep);
+ var surTotal=sur*years;
+ var net=pay-surTotal;
+ var be=ded+dep+surTotal;
+ var costFile=repair-pay+surTotal;
+ $('b-r-ded').textContent=money(ded);$('b-r-pay').textContent=money(pay);$('b-r-sur').textContent=money(surTotal);
+ $('b-r-net').textContent=money(net);$('b-r-be').textContent=money(be);$('b-r-oop').textContent=money(repair);$('b-r-file').textContent=money(costFile);
+ var v,msg;
+ if(repair<=0){v='Enter a repair cost';msg='Enter the estimated repair cost to compare filing with paying out of pocket.';}
+ else if(net>0.005){v='Filing looks better';msg='Filing looks better by about '+money(net)+'. The repair estimate is above the break-even repair cost of '+money(be)+' (deductible'+(dep>0?' + depreciation':'')+' + total surcharge).';}
+ else if(net<-0.005){v='Paying out of pocket looks better';msg='Paying out of pocket looks better by about '+money(-net)+'. Filing would make sense only if the covered repair cost is above '+money(be)+'.';}
+ else{v='About break-even';msg='Filing and paying out of pocket come out about the same at a repair cost near '+money(be)+'. Consider other factors such as claim history.';}
+ if(repair>0&&repair<=ded){msg+=' The repair estimate is not above the deductible, so the insurer would generally pay nothing.';}
+ $('b-r-verdict').textContent=v;$('b-r-note').textContent=msg;
+}
+if($('calc')){['b-kind','b-repair','b-dtype','b-pct','b-home','b-dol','b-sur','b-years','b-dep'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc);});
+ $('b-kind').addEventListener('change',function(){if(this.value==='auto'){$('b-dtype').value='dollar';}calc();});
+ $('b-reset').addEventListener('click',function(){$('b-kind').value='home';$('b-repair').value='9000';$('b-dtype').value='percent';$('b-pct').value='2';$('b-home').value='300000';$('b-dol').value='1000';$('b-sur').value='150';$('b-years').value='4';$('b-dep').value='0';calc();});
+ calc();}
+function sdSave(){try{var s={};document.querySelectorAll('.sd-chk').forEach(function(c){if(c.checked)s[c.getAttribute('data-k')]=1;});localStorage.setItem('tsch-storm-checklist',JSON.stringify(s));}catch(e){}}
+function sdCount(){var all=document.querySelectorAll('.sd-chk'),d=0;all.forEach(function(c){if(c.checked)d++;c.parentNode.classList.toggle('done',c.checked);});if($('sd-progress'))$('sd-progress').textContent=d+' of '+all.length+' checked';}
+if($('stormcheck')){try{var s=JSON.parse(localStorage.getItem('tsch-storm-checklist')||'{}');document.querySelectorAll('.sd-chk').forEach(function(c){if(s[c.getAttribute('data-k')])c.checked=true;});}catch(e){}
+ document.querySelectorAll('.sd-chk').forEach(function(c){c.addEventListener('change',function(){sdCount();sdSave();});});
+ $('sd-reset').addEventListener('click',function(){document.querySelectorAll('.sd-chk').forEach(function(c){c.checked=false;});sdCount();sdSave();});
+ $('sd-filter').addEventListener('change',function(){var v=this.value;document.querySelectorAll('.chk-group').forEach(function(g,i){var show=v==='all'||(v==='home'&&i!==4)||(v==='auto'&&(i===0||i===4||i===6||i===7));g.style.display=show?'':'none';});});
+ sdCount();}
+})();
+</script>
+<footer class="site"><div class="wrap"><p><strong>Texas Storm Claim Helper</strong> &mdash; Independent Informational Guide — Not a Public Adjuster, Law Firm, or Insurance Agency.</p><p class="links"><a href="/texas-storm-claim-helper/">Home</a> &middot; <a href="/texas-storm-claim-helper/deductible-break-even-calculator">Deductible Break-Even Calculator</a> &middot; <a href="/texas-storm-claim-helper/storm-damage-checklist">Storm Damage Checklist</a> &middot; <a href="/texas-storm-claim-helper/#guides">Storm Guides</a> &middot; <a href="https://dannyreese70-merch.printify.me" rel="noopener" target="_blank">Merch Store</a> &middot; <a href="/texas-storm-claim-helper/privacy/">Privacy</a> &middot; <a href="/texas-storm-claim-helper/terms/">Terms &amp; Disclosures</a></p><p>As an Amazon Associate we earn from qualifying purchases. Some links on this site are affiliate links, which means we may earn a commission at no extra cost to you.</p><p>Calculators, checklists, and guides are general information only, not legal, insurance, or contractor advice. Your policy controls your coverage. For emergencies call 911; for claim questions contact your insurer or the Texas Department of Insurance.</p><p>Questions or corrections: <a href="mailto:localhubsites@proton.me">localhubsites@proton.me</a></p></div></footer>
+</body>
+</html>

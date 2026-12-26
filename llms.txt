@@ -1,0 +1,37 @@
+# Free Tools & Guides
+
+> Free calculators, checklists, and plain-English guides: Texas Storm Claim Helper, Moving Cost Checklist, and Baby Gift & Registry Guide.
+
+Home: https://dannyreese70.github.io/
+Contact: localhubsites@proton.me
+
+## Sites
+
+### Texas Storm Claim Helper
+
+A free deductible vs. claim break-even calculator, a printable storm damage documentation checklist, and plain-English guides on Texas wind and hail deductibles, roof claims, and auto hail damage.
+
+- Home: https://dannyreese70.github.io/texas-storm-claim-helper/
+- Sitemap: https://dannyreese70.github.io/texas-storm-claim-helper/sitemap.xml
+- llms.txt: https://dannyreese70.github.io/texas-storm-claim-helper/llms.txt
+
+### Moving Cost Checklist
+
+A free moving cost and truck size calculator, an interactive printable 8-week moving and Texas utility and address-change checklist, and guides on packing, trucks, and setting up utilities.
+
+- Home: https://dannyreese70.github.io/moving-cost-checklist/
+- Sitemap: https://dannyreese70.github.io/moving-cost-checklist/sitemap.xml
+- llms.txt: https://dannyreese70.github.io/moving-cost-checklist/llms.txt
+
+### Baby Gift & Registry Guide
+
+A free first-year baby cost calculator, a baby card message writer, and guides on baby shower gifts, registry must-haves, newborn essentials, and new-baby flowers.
+
+- Home: https://dannyreese70.github.io/baby-gift-and-registry-guide/
+- Sitemap: https://dannyreese70.github.io/baby-gift-and-registry-guide/sitemap.xml
+- llms.txt: https://dannyreese70.github.io/baby-gift-and-registry-guide/llms.txt
+
+## Site index
+
+- Sitemap: https://dannyreese70.github.io/sitemap.xml
+- robots.txt: https://dannyreese70.github.io/robots.txt
