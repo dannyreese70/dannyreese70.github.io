@@ -100,7 +100,7 @@
 
 <main>
   <section class="intro">
-    <p>Outlaw country rock and truck driver songs by <strong>DANNYREESE70</strong>, a Texas truck driver and songwriter. Tap <strong>Download all for offline</strong> once, then play them down the road with no internet and no cell signal.</p>
+    <p>Outlaw country rock and truck driver songs by <strong>DANNYREESE70</strong>, a Texas truck driver and songwriter. Tap <strong>Download All</strong> once, or <strong>Save Offline</strong> on the songs you want, then play them down the road with no internet and no cell signal.</p>
   </section>
 
   <section class="offline-panel" aria-labelledby="offlineHeading">
@@ -111,23 +111,59 @@
     <div class="progress" role="progressbar" aria-label="Offline download progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressWrap">
       <div id="progressBar" class="progress-bar"></div>
     </div>
+    <p id="totalUsed" class="total-used">Offline storage used: 0.0 MB</p>
     <p id="progressText" class="muted">Songs save to this device only. Nothing is uploaded.</p>
     <div class="offline-actions">
-      <button id="downloadAllBtn" class="btn btn-amber" type="button">Download all for offline</button>
-      <button id="removeAllBtn" class="btn btn-ghost" type="button">Remove offline songs</button>
+      <button id="downloadAllBtn" class="btn btn-amber" type="button">Download All</button>
+      <button id="removeAllBtn" class="btn btn-ghost" type="button">Remove all</button>
     </div>
+    <p id="persistNote" class="muted small"></p>
     <p id="installHint" class="muted small" hidden></p>
+  </section>
+
+  <section class="add-panel" aria-labelledby="addHeading">
+    <h2 id="addHeading">Add Songs</h2>
+    <p class="muted small">Add your own music to this offline library. Songs you add are stored on this device only and are never uploaded anywhere.</p>
+    <div id="dropZone" class="drop-zone">
+      <button id="importBtn" class="btn btn-amber" type="button">Import audio files</button>
+      <span class="muted small drop-hint">or drag and drop audio files here (MP3, M4A/AAC, WAV, OGG, FLAC, OPUS)</span>
+      <input id="fileInput" type="file" multiple accept="audio/*,.mp3,.m4a,.aac,.wav,.ogg,.oga,.flac,.opus" hidden>
+    </div>
+    <form id="urlForm" class="url-form" onsubmit="return false">
+      <label for="urlInput" class="small">Or paste a direct link to an audio file</label>
+      <div class="url-row">
+        <input id="urlInput" type="url" inputmode="url" placeholder="https://example.com/song.mp3" autocomplete="off">
+        <button id="urlBtn" class="btn btn-ghost" type="button">Save link offline</button>
+      </div>
+    </form>
+    <p id="addStatus" class="add-status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="pl-panel" aria-labelledby="plHeading">
+    <h2 id="plHeading">Playlists</h2>
+    <form id="plForm" class="pl-form">
+      <input id="plName" type="text" maxlength="80" placeholder="New playlist name" aria-label="New playlist name">
+      <button class="btn btn-ghost" type="submit">Create playlist</button>
+    </form>
+    <ul id="playlistList" class="playlist-list"></ul>
+    <p id="plStatus" class="muted small" role="status" aria-live="polite"></p>
   </section>
 
   <section class="list-section" aria-labelledby="songsHeading">
     <h2 id="songsHeading">Songs <span id="songCount" class="muted small"></span></h2>
+    <div class="view-bar">
+      <label for="viewSelect" class="small">Show</label>
+      <select id="viewSelect" aria-label="Choose all songs or a playlist"></select>
+      <button id="playViewBtn" class="mini-btn save-btn" type="button">▶ Play all</button>
+      <span id="viewLabel" class="muted small"></span>
+    </div>
     <ol id="songList" class="song-list"></ol>
     <noscript><p>Turn on JavaScript to use the player.</p></noscript>
   </section>
 
   <section class="about">
     <h2>About this player</h2>
-    <p>DANNYREESE70 writes the lyrics and sings every song, and plays bass guitar. This free player keeps his singles on your phone or computer so they play in airplane mode, in dead zones, and anywhere the signal drops. Add it to your home screen with <strong>Install App</strong> for one-tap listening.</p>
+    <p>DANNYREESE70 writes the lyrics and sings every song, and plays bass guitar. This free player keeps his singles, plus any songs you add yourself, on your phone or computer so they play in airplane mode, in dead zones, and anywhere the signal drops. Add it to your home screen with <strong>Install App</strong> for one-tap listening.</p>
   </section>
 </main>
 
@@ -153,7 +189,7 @@
       <img src="img/artist.webp" alt="" width="48" height="48">
       <div class="now-text">
         <span id="nowTitle" class="now-title">Pick a song</span>
-        <span class="now-artist">DANNYREESE70</span>
+        <span class="now-artist" id="nowArtist">DANNYREESE70</span>
       </div>
     </div>
     <div class="seek">

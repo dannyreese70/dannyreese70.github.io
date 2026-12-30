@@ -1,5 +1,5 @@
 /* DANNYREESE70 Offline Music service worker */
-const VERSION = "v1";
+const VERSION = "v3";
 const SHELL_CACHE = "dr70-offline-music-shell-" + VERSION;
 const AUDIO_CACHE = "dr70-offline-music-audio-v1";
 const SHELL = [
