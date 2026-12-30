@@ -31,6 +31,14 @@ A free first-year baby cost calculator, a baby card message writer, and guides o
 - Sitemap: https://dannyreese70.github.io/baby-gift-and-registry-guide/sitemap.xml
 - llms.txt: https://dannyreese70.github.io/baby-gift-and-registry-guide/llms.txt
 
+### DANNYREESE70 Offline Music
+
+A free, installable offline music player with outlaw country rock and truck driver songs by DANNYREESE70. Save the songs once and play them with no internet.
+
+- Home: https://dannyreese70.github.io/offline-music/
+- Sitemap: https://dannyreese70.github.io/offline-music/sitemap.xml
+- llms.txt: https://dannyreese70.github.io/offline-music/llms.txt
+
 ## Site index
 
 - Sitemap: https://dannyreese70.github.io/sitemap.xml

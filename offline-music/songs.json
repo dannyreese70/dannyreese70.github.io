@@ -1,0 +1,128 @@
+[
+ {
+  "id": "no-brakes",
+  "title": "No Brakes",
+  "src": "songs/no-brakes.mp3",
+  "bytes": 5946013,
+  "duration": 371.6
+ },
+ {
+  "id": "blackhawk-escort",
+  "title": "Blackhawk Escort",
+  "src": "songs/blackhawk-escort.mp3",
+  "bytes": 4444711,
+  "duration": 277.8
+ },
+ {
+  "id": "hammer-lane",
+  "title": "Hammer Lane",
+  "src": "songs/hammer-lane.mp3",
+  "bytes": 4234890,
+  "duration": 264.6
+ },
+ {
+  "id": "rollin-at-dawn",
+  "title": "Rollin At Dawn",
+  "src": "songs/rollin-at-dawn.mp3",
+  "bytes": 4942498,
+  "duration": 308.9
+ },
+ {
+  "id": "storms-comin-down",
+  "title": "Storm's Comin' Down",
+  "src": "songs/storms-comin-down.mp3",
+  "bytes": 5441128,
+  "duration": 340.0
+ },
+ {
+  "id": "veterans-tribute-song",
+  "title": "Veterans Tribute Song",
+  "src": "songs/veterans-tribute-song.mp3",
+  "bytes": 4761947,
+  "duration": 297.6
+ },
+ {
+  "id": "americas-250th",
+  "title": "America's 250th",
+  "src": "songs/americas-250th.mp3",
+  "bytes": 3507645,
+  "duration": 219.2
+ },
+ {
+  "id": "diesel-dont-die",
+  "title": "Diesel Don't Die",
+  "src": "songs/diesel-dont-die.mp3",
+  "bytes": 2260456,
+  "duration": 141.2
+ },
+ {
+  "id": "shes-my-freight-shaker",
+  "title": "She's My Freight Shaker",
+  "src": "songs/shes-my-freight-shaker.mp3",
+  "bytes": 2841426,
+  "duration": 177.6
+ },
+ {
+  "id": "diesel-rebel-clean",
+  "title": "Diesel Rebel (Clean)",
+  "src": "songs/diesel-rebel-clean.mp3",
+  "bytes": 3373485,
+  "duration": 210.8
+ },
+ {
+  "id": "i-dont-fold",
+  "title": "I Don't Fold",
+  "src": "songs/i-dont-fold.mp3",
+  "bytes": 3116850,
+  "duration": 194.8
+ },
+ {
+  "id": "loud-pipes-save-lives",
+  "title": "Loud Pipes Save Lives",
+  "src": "songs/loud-pipes-save-lives.mp3",
+  "bytes": 2960542,
+  "duration": 185.0
+ },
+ {
+  "id": "outlaw-family",
+  "title": "Outlaw Family",
+  "src": "songs/outlaw-family.mp3",
+  "bytes": 3489253,
+  "duration": 218.0
+ },
+ {
+  "id": "take-the-r-outta-friend",
+  "title": "Take the R Outta Friend",
+  "src": "songs/take-the-r-outta-friend.mp3",
+  "bytes": 3407343,
+  "duration": 212.9
+ },
+ {
+  "id": "twelve-miles-in",
+  "title": "Twelve Miles In (Are We There Yet?)",
+  "src": "songs/twelve-miles-in.mp3",
+  "bytes": 2836841,
+  "duration": 177.3
+ },
+ {
+  "id": "sugar-sandwiches",
+  "title": "Sugar Sandwiches",
+  "src": "songs/sugar-sandwiches.mp3",
+  "bytes": 3396887,
+  "duration": 212.3
+ },
+ {
+  "id": "laughing-all-the-way",
+  "title": "Laughing All the Way",
+  "src": "songs/laughing-all-the-way.mp3",
+  "bytes": 3470452,
+  "duration": 216.9
+ },
+ {
+  "id": "little-mouse-shredder",
+  "title": "Little Mouse Shredder",
+  "src": "songs/little-mouse-shredder.mp3",
+  "bytes": 4677937,
+  "duration": 292.3
+ }
+]
