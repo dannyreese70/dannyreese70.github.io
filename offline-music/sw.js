@@ -1,5 +1,5 @@
 /* DANNYREESE70 Offline Music service worker */
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL_CACHE = "dr70-offline-music-shell-" + VERSION;
 const AUDIO_CACHE = "dr70-offline-music-audio-v1";
 const SHELL = [
@@ -8,6 +8,7 @@ const SHELL = [
   "./styles.css",
   "./app.js",
   "./songs.json",
+  "./search-index.json",
   "./manifest.webmanifest",
   "./favicon.png",
   "./apple-touch-icon.png",
@@ -98,6 +99,19 @@ async function cleanResponse(res) {
 async function shellResponse(request) {
   const cache = await caches.open(SHELL_CACHE);
   const url = new URL(request.url);
+  if (url.searchParams.get("find") === "1") {
+    try {
+      const res = await fetch(url.pathname, { cache: "no-store" });
+      if (res && res.ok) {
+        await cache.put(new Request(new URL(url.pathname, self.location.origin).href), res.clone());
+        return res;
+      }
+      throw new Error("Catalog unavailable");
+    } catch (e) {
+      const cached = await cache.match(new URL(url.pathname, self.location.origin).href);
+      return cached ? cleanResponse(cached) : new Response("Offline", { status: 503 });
+    }
+  }
   let key = request;
   if (request.mode === "navigate") key = "./index.html";
   const cached = await cache.match(key, { ignoreSearch: true });

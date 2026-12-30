@@ -124,5 +124,47 @@
   "src": "songs/little-mouse-shredder.mp3",
   "bytes": 4677937,
   "duration": 292.3
+ },
+ {
+  "id": "freedom-250-years",
+  "title": "Freedom 250 Years",
+  "src": "songs/freedom-250-years.mp3",
+  "bytes": 4707570,
+  "duration": 294.2
+ },
+ {
+  "id": "devil-on-my-six",
+  "title": "Devil On My Six",
+  "src": "songs/devil-on-my-six.mp3",
+  "bytes": 4932848,
+  "duration": 308.3
+ },
+ {
+  "id": "never-look-back",
+  "title": "Never Look Back",
+  "src": "songs/never-look-back.mp3",
+  "bytes": 5281426,
+  "duration": 330.1
+ },
+ {
+  "id": "the-70s-were-hard",
+  "title": "The 70s Were Hard",
+  "src": "songs/the-70s-were-hard.mp3",
+  "bytes": 4276236,
+  "duration": 267.2
+ },
+ {
+  "id": "smoky-mountain-rumble",
+  "title": "Smoky Mountain Rumble",
+  "src": "songs/smoky-mountain-rumble.mp3",
+  "bytes": 4801197,
+  "duration": 300.0
+ },
+ {
+  "id": "these-hands-know",
+  "title": "These Hands Know",
+  "src": "songs/these-hands-know.mp3",
+  "bytes": 5836059,
+  "duration": 364.7
  }
 ]
