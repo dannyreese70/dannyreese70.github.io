@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dannyreese70.github.io/offline-music/sitemap.xml
+Sitemap: https://dannyreese70.com/offline-music/sitemap.xml

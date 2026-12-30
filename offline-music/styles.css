@@ -125,3 +125,44 @@ input[type=range]{flex:1;accent-color:var(--amber);height:28px;margin:0}
 .edit-form label{display:flex;flex-direction:column;font-size:.78rem;color:var(--muted);gap:2px;flex:1;min-width:140px}
 .edit-form input{background:#0c0a08;border:1px solid var(--line);border-radius:8px;color:var(--text);padding:8px;font:inherit}
 .song.empty{color:var(--muted);padding:12px 0}
+
+.install-guide{background:var(--panel);border:2px solid var(--amber);border-radius:14px;padding:18px 16px;scroll-margin-top:110px}
+.install-guide h2{font-size:1.7rem;color:var(--amber);font-weight:900}
+.install-lead{font-size:1.08rem;margin:8px 0 14px}
+.install-guides{display:grid;gap:12px}
+.guide-card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.guide-card h3{margin:0 0 8px;font-size:1.35rem}
+.guide-card p,.guide-card li{font-size:1.08rem;line-height:1.5}
+.guide-card ol{padding-left:1.5em;margin:8px 0 0}
+.guide-card li{margin:0 0 10px;padding-left:4px}
+.guide-card p{margin:6px 0 10px}
+.big-install{width:100%;font-size:1.15rem;min-height:56px;margin:4px 0 12px}
+.manual{border-top:1px solid var(--line);padding-top:8px;border-radius:8px}
+.manual .manual-title{font-weight:700}
+.manual.attention{outline:3px solid var(--amber);outline-offset:6px}
+.share-icon{display:inline-block;width:22px;height:22px;vertical-align:-4px;color:#6cb8ff}
+.share-panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.device-note{margin:0;font-size:1.08rem;font-weight:700;flex:1 1 200px}
+.share-btn{background:#fff4df;color:#1a1206;border-color:#fff4df;font-size:1.08rem;min-height:50px}
+.toast{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff4df;color:#1a1206;padding:14px 22px;border-radius:12px;font-size:1.1rem;font-weight:800;z-index:50;box-shadow:0 6px 24px #000b;width:max-content;max-width:calc(100% - 32px);text-align:center}
+@media (min-width:720px){
+ .install-guides{grid-template-columns:1fr 1fr}
+ .install-guide{scroll-margin-top:110px}
+}
+@media (max-width:420px){
+ .top{padding:8px 10px;gap:8px}
+ .brand{gap:8px}
+ .brand img{width:44px;height:44px}
+ .top .eyebrow{display:none}
+ .site-title{font-size:1.05rem}
+ .site-title span{font-size:.95rem}
+ .top-actions .btn{padding:6px 10px;font-size:.82rem;min-height:40px}
+ .top-actions #netStatus{display:none}
+ .share-btn{width:100%}
+ .install-guide{scroll-margin-top:80px}
+ .song-actions{padding-left:0;gap:6px}
+ .saved{white-space:normal}
+}
+
+.offline-head{flex-wrap:wrap}
+.offline-head h2{white-space:nowrap}

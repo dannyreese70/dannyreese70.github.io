@@ -1,5 +1,5 @@
 /* DANNYREESE70 Offline Music service worker */
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL_CACHE = "dr70-offline-music-shell-" + VERSION;
 const AUDIO_CACHE = "dr70-offline-music-audio-v1";
 const SHELL = [
@@ -89,6 +89,12 @@ async function audioResponse(request) {
   });
 }
 
+async function cleanResponse(res) {
+  if (!res || !res.redirected) return res;
+  const body = await res.blob();
+  return new Response(body, { status: res.status, statusText: res.statusText, headers: res.headers });
+}
+
 async function shellResponse(request) {
   const cache = await caches.open(SHELL_CACHE);
   const url = new URL(request.url);
@@ -98,7 +104,7 @@ async function shellResponse(request) {
   if (cached) {
     // Refresh in the background when online.
     fetch(request).then((res) => { if (res && res.ok && request.method === "GET" && request.mode !== "navigate") cache.put(request, res.clone()); else if (res && res.ok && request.mode === "navigate") cache.put("./index.html", res.clone()); }).catch(() => {});
-    return cached;
+    return cleanResponse(cached);
   }
   try {
     const res = await fetch(request);
@@ -118,6 +124,8 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  const scopePath = new URL(self.registration.scope).pathname;
+  if (!url.pathname.startsWith(scopePath)) return;
   if (/\/songs\/[^/]+\.mp3$/.test(url.pathname)) {
     event.respondWith(audioResponse(request));
     return;

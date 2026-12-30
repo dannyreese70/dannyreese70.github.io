@@ -2,11 +2,11 @@
 
 > A free, installable offline music player with outlaw country rock and truck driver songs by DANNYREESE70, a Texas truck driver and songwriter from Sherman, Texas. Save the songs once and play them with no internet or cell signal.
 
-- Player: https://dannyreese70.github.io/offline-music/
+- Player: https://dannyreese70.com/offline-music/
 - Artist site and custom song orders: https://dannyreese70.com/
 - Custom song prices: $49 song, $89 picture video, $99 music video, +$20 for 24-hour rush
 - Merch: https://dannyreese70-merch.printify.me
-- Sitemap: https://dannyreese70.github.io/offline-music/sitemap.xml
+- Sitemap: https://dannyreese70.com/offline-music/sitemap.xml
 
 ## Songs (18 singles by DANNYREESE70)
 

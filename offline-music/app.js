@@ -851,38 +851,121 @@
     el.classList.toggle("offline", off);
   }
 
-  // ---------- install ----------
+  // ---------- install & share ----------
+  const SHARE_URL = "https://dannyreese70.com/offline-music/";
+  let toastTimer = null;
+  function toast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { t.hidden = true; }, 3000);
+  }
+
+  function isInstalled() {
+    return window.matchMedia("(display-mode: standalone)").matches ||
+      window.matchMedia("(display-mode: fullscreen)").matches ||
+      window.matchMedia("(display-mode: minimal-ui)").matches ||
+      navigator.standalone === true;
+  }
+
+  function setupShare() {
+    $("shareBtn").addEventListener("click", async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: "DANNYREESE70 Offline Music",
+            text: "Listen to DANNYREESE70's music and your own songs, even with no internet.",
+            url: SHARE_URL
+          });
+          return;
+        } catch (e) {
+          if (e && e.name === "AbortError") return;
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(SHARE_URL);
+        toast("Link copied");
+      } catch (e) {
+        const prev = document.activeElement;
+        const ta = document.createElement("textarea");
+        ta.value = SHARE_URL;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) {}
+        ta.remove();
+        if (prev && prev.focus) prev.focus();
+        if (ok) toast("Link copied");
+        else window.prompt("Copy this link:", SHARE_URL);
+      }
+    });
+  }
+
   function setupInstall() {
     const btn = $("installBtn");
+    const guide = $("installGuide");
+    const androidBtn = $("androidInstallBtn");
+    const manual = $("androidManual");
+    const guides = $("installGuides");
     const hint = $("installHint");
-    const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-    if (standalone) return;
+    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    let installedNow = false;
+    if (isIOS) guides.prepend($("iosGuide"));
+
+    function sync() {
+      const hidden = installedNow || isInstalled();
+      guide.hidden = hidden;
+      btn.hidden = hidden;
+      if (hidden) hint.hidden = true;
+    }
+    function scrollToGuide() {
+      guide.scrollIntoView({ block: "start", behavior: "smooth" });
+    }
+    async function promptInstall(fromGuide) {
+      if (deferredInstall) {
+        const e = deferredInstall;
+        deferredInstall = null;
+        manual.classList.remove("attention");
+        try {
+          await e.prompt();
+          const choice = await e.userChoice;
+          if (choice && choice.outcome === "accepted") { toast("Installing DANNYREESE70 Offline Music…"); }
+        } catch (err) {
+          manual.classList.add("attention");
+        }
+        return;
+      }
+      manual.classList.add("attention");
+      if (!fromGuide) {
+        scrollToGuide();
+      } else {
+        toast("Follow the steps below to install the app.");
+      }
+    }
+
     window.addEventListener("beforeinstallprompt", (e) => {
       e.preventDefault();
       deferredInstall = e;
-      btn.hidden = false;
+      sync();
     });
-    btn.addEventListener("click", async () => {
-      if (deferredInstall) {
-        deferredInstall.prompt();
-        try { await deferredInstall.userChoice; } catch (e) {}
-        deferredInstall = null;
-        btn.hidden = true;
-      } else {
-        hint.hidden = false;
-      }
+    btn.addEventListener("click", () => {
+      if (deferredInstall && !isIOS) promptInstall(false);
+      else scrollToGuide();
     });
-    window.addEventListener("appinstalled", () => { btn.hidden = true; deferredInstall = null; });
-    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    if (isIOS) {
-      btn.hidden = false;
-      hint.hidden = false;
-      hint.textContent = "To install on iPhone or iPad: tap Share, then \"Add to Home Screen\".";
-      btn.addEventListener("click", () => { hint.hidden = false; });
-    } else {
-      btn.hidden = false;
-      hint.textContent = "To install: open your browser menu and choose \"Install app\" or \"Add to Home screen\".";
-    }
+    androidBtn.addEventListener("click", () => promptInstall(true));
+    window.addEventListener("appinstalled", () => {
+      installedNow = true;
+      deferredInstall = null;
+      sync();
+      toast("DANNYREESE70 Offline Music is installed.");
+    });
+    const mq = window.matchMedia("(display-mode: standalone)");
+    if (mq.addEventListener) mq.addEventListener("change", sync);
+    sync();
   }
 
   // ---------- add songs UI ----------
@@ -978,6 +1061,7 @@
     bind();
     setupMediaSession();
     setupInstall();
+    setupShare();
     setupAddSongs();
     updateNet();
     try {
