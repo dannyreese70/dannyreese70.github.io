@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dannyreese70.kidsrulepool",
+      "sha256_cert_fingerprints": [
+        "B1:D0:A5:E7:10:1B:41:83:DC:E2:6D:00:D0:BF:FC:70:70:B8:53:17:5B:D2:2D:F9:26:7A:88:72:1C:B2:43:7D"
+      ]
+    }
+  }
+]
